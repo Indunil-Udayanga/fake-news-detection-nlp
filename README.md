@@ -50,13 +50,14 @@ The goal is to classify news articles as **Real** or **Fake** based on their tex
 ---
 
 ## 📊 Model Performance
-| Model                       | Accuracy  | Precision | Recall  | F1-Score |
-|-----------------------------|-----------|-----------|---------|----------|
-| Logistic Regression         | 0.9514    | 0.9420    | 0.9604  | 0.9511   |
-| Naive Bayes                 | 0.8791    | 0.9736    | 0.7757  | 0.8634   |
-| K-Nearest Neighbors (KNN)   | 0.5808    | 0.5406    | 0.9932  | 0.7001   |
-| Random Forest               | 0.9309    | 0.9485    | 0.9091  | 0.9284   |
-| **Linear SVC (Best)**       | 0.9636    | 0.9566    | 0.9702  | 0.9634   |
+| Model                      | Accuracy | Precision | Recall  | F1-Score |
+|----------------------------|---------|-----------|---------|----------|
+| Logistic Regression        | 0.9514  | 0.9420    | 0.9604  | 0.9511   |
+| Naive Bayes                | 0.8791  | 0.9736    | 0.7757  | 0.8634   |
+| K-Nearest Neighbors (KNN)  | 0.5808  | 0.5406    | 0.9932  | 0.7001   |
+| Random Forest              | 0.9309  | 0.9485    | 0.9091  | 0.9284   |
+| **Linear SVC (Best)**      | **0.9636** | **0.9566** | **0.9702** | **0.9634** |
+
 
 
 ---
