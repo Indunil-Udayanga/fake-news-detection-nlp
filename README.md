@@ -58,8 +58,15 @@ The goal is to classify news articles as **Real** or **Fake** based on their tex
 | Random Forest              | 0.9309  | 0.9485    | 0.9091  | 0.9284   |
 | **Linear SVC (Best)**      | **0.9636** | **0.9566** | **0.9702** | **0.9634** |
 
+---
 
+## 📂 Dataset
 
+The dataset used in this project contains labeled news articles classified as **Fake** or **Real**.  
+
+> ⚠️ **Note:** The dataset is **not included** in this repository due to its large size.  
+
+You can download it directly from Kaggle using the Kaggle API
 ---
 ## 📝 Important Note
 - **No `.pkl` files are included or uploaded** in this repository.  
