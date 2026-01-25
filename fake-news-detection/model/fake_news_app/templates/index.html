@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fake News Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1> AI-Based Fake News Detection</h1>
+
+    <div class="main-section">
+
+        <div class="info-section">
+            <h2>What is Fake News?</h2>
+            <p>
+                Fake news is false or misleading information presented as real news.
+                It is often created to influence opinions, spread rumors, or gain attention online.
+            </p>
+
+            <h2>How Do We Identify Fake News?</h2>
+            <p>
+                This system uses Artificial Intelligence and Machine Learning to analyze news content.
+                The entered text is cleaned and processed, then converted into numerical features using
+                TF-IDF.
+            </p>
+            <p>
+                A trained machine learning model studies word patterns, writing style, and sentence
+                structure. Based on this analysis, the system predicts whether the news is real or fake.
+            </p>
+        </div>
+
+        <div class="input-section">
+            <h2>Check News Authenticity</h2>
+
+            <form method="POST">
+                <textarea name="news" placeholder="Paste news article or headline here..." required></textarea>
+                <button type="submit">Analyze News</button>
+            </form>
+
+            {% if prediction %}
+                <div class="result {{ prediction_class }}">
+                    {{ prediction }}
+                </div>
+            {% endif %}
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

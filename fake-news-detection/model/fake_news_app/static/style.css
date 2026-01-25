@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #000000, #081a33);
+    color: #ffffff;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    margin-top: 40px;
+    background: #0b1c2d;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.9);
+}
+
+h1 {
+    text-align: center;
+    color: #4da3ff;
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: #8fc9ff;
+}
+
+.main-section {
+    display: flex;
+    gap: 35px;
+}
+
+.info-section {
+    width: 55%;
+    line-height: 1.7;
+    color: #d6d6d6;
+}
+
+.input-section {
+    width: 45%;
+    background: #020c1b;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+textarea {
+    width: 100%;
+    height: 85px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: #0b1c2d;
+    color: #ffffff;
+}
+
+textarea::placeholder {
+    color: #9aa0a6;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 11px;
+    background: #1f6feb;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3b82f6;
+}
+
+.result {
+    margin-top: 18px;
+    padding: 12px;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
